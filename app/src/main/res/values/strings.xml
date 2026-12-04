@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FE Video Support</string>
+    <string name="login_subtitle">Field Engineer video support login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="captcha">Captcha</string>
+    <string name="refresh_captcha">Refresh captcha</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="enter_otp">Enter OTP</string>
+    <string name="otp">OTP</string>
+    <string name="verify_login">Verify &amp; Login</string>
+    <string name="logout">Logout</string>
+    <string name="presence_connecting">Connecting presence…</string>
+    <string name="presence_connected">Presence connected</string>
+    <string name="video_support">Video Support</string>
+    <string name="video_support_hint">Request a live video call with your supervisor.</string>
+    <string name="request_support">Request Support</string>
+    <string name="select_supervisor">Select Supervisor</string>
+    <string name="refresh">Refresh</string>
+    <string name="no_supervisor">No Supervisor available</string>
+    <string name="ringing">Ringing…</string>
+    <string name="cancel">Cancel</string>
+    <string name="mic">Microphone</string>
+    <string name="camera">Camera</string>
+    <string name="switch_camera">Switch camera</string>
+    <string name="speaker">Speaker</string>
+    <string name="end_call">End call</string>
+    <string name="join">Join</string>
+    <string name="decline">Decline</string>
+    <string name="video_invite_title">Video Call Invitation</string>
+    <string name="configure_server">Configure Server</string>
+    <string name="configure_server_hint">Confirm API URL, app version id, password salt and TLS trust settings. These are saved on this device and used for login and calls.</string>
+    <string name="api_url">API_URL</string>
+    <string name="app_version_id">APP_VERSION_ID</string>
+    <string name="password_salt">PASSWORD_SALT</string>
+    <string name="trust_all_certs">TRUST_ALL_CERTS (self-signed / IP certs)</string>
+    <string name="save_and_continue">Save &amp; Continue</string>
+</resources>
