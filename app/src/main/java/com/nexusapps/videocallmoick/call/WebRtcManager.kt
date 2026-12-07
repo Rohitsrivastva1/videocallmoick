@@ -120,9 +120,13 @@ class WebRtcManager(
                 "WebRTC-BalancedDegradationSettings/Disabled/" +
                 "WebRTC-CpuVideoAdaptor/Disabled/" +
                 "WebRTC-ForceSimulatedOveruseIntervalMs/Disabled/"
+        // MediaSFU's AAR ships WebRTC JNI inside libmediasoupclient_so.so.
+        // The default name, jingle_peerconnection_so, is not in the APK.
+        val nativeLibrary = "mediasoupclient_so"
         try {
             PeerConnectionFactory.initialize(
                 PeerConnectionFactory.InitializationOptions.builder(appContext)
+                    .setNativeLibraryName(nativeLibrary)
                     .setFieldTrials(fieldTrials)
                     .setEnableInternalTracer(false)
                     .createInitializationOptions()
@@ -134,6 +138,7 @@ class WebRtcManager(
             try {
                 PeerConnectionFactory.initialize(
                     PeerConnectionFactory.InitializationOptions.builder(appContext)
+                        .setNativeLibraryName(nativeLibrary)
                         .setEnableInternalTracer(false)
                         .createInitializationOptions()
                 )
